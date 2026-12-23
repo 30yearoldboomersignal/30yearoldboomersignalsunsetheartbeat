@@ -1,0 +1,10 @@
+{
+  "audit_created_datetime": "2026-12-20T08:15:01.608966Z",
+  "run_id": "20261218_171205",
+  "script_filename": "Signal.ipy",
+  "script_created_datetime": "2026-12-18T17:12:31.796665Z",
+  "source_bundle_sha256": "c77015d2d45886b884bd8b653d8176af31407cc67e50a8e2ada17acaf9c3fb5d",
+  "model_filename": "model_v884_20261218_171205.csv",
+  "model_created_datetime": "2026-12-20T08:15:00.706494Z",
+  "model_sha256": "876f02076e45dfe8f0a40af90cd1d418495350f6895c49aab8f186cd7f683020"
+}
