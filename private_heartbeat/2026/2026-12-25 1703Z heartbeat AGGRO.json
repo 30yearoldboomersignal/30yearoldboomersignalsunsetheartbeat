@@ -1,0 +1,10 @@
+{
+  "current_datetime": "2026-12-25T17:03:52.147641+00:00",
+  "current_private_signal": "AGGRO",
+  "private_signal_delay_hours": 0,
+  "model": {
+    "model_filename": "live_model.csv",
+    "model_creation_date": "2026-12-18",
+    "model_hash": "876f02076e45dfe8f0a40af90cd1d418495350f6895c49aab8f186cd7f683020"
+  }
+}
